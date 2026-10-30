@@ -1,50 +1,49 @@
-# Seif Amr (Ledev0)
-I'm Seif Amr, developer from Egypt. I keep my profile minimal and focused on learning and building.
+# Seif Amr
 
----
+**Aspiring DevOps Engineer** · Egypt
 
-## About / نبذة
-- Name: Seif Amr
-- GitHub: @Ledev0
----
+I'm building a deep foundation in Linux, networking and automation before moving on to CI/CD, containers and cloud. I learn by building, and I keep my work public.
 
-## Current focus / التركيز الحالي
-- Learning: Python, OOP
-- Goal: Become a Software Enginner
+[![GitHub](https://img.shields.io/badge/GitHub-Ledev0-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Ledev0)
+[![Email](https://img.shields.io/badge/Email-seifamr.dev%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:seifamr.dev@gmail.com)
 
----
+## Focus
 
-## Skills / المهارات
-### Languages
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+- **Direction:** DevOps engineering: Linux, networking and automation first, then CI/CD, containers and infrastructure as code
+- **Environment:** Arch Linux (Hyprland), Neovim, tmux. I run and maintain my own system, services and configuration
+- **Approach:** foundations before tools; each learning block ends with something built and pushed to GitHub
 
-### Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![tmux](https://img.shields.io/badge/tmux-1BB91F?style=for-the-badge&logo=tmux&logoColor=white)
-![Neovim](https://img.shields.io/badge/Neovim-57A143?style=for-the-badge&logo=neovim&logoColor=white)
-![Vim](https://img.shields.io/badge/Vim-019733?style=for-the-badge&logo=vim&logoColor=white)
-![WSL](https://img.shields.io/badge/WSL-0078D6?style=for-the-badge&logo=linux&logoColor=white)
+## Roadmap
 
-### OS
-![Windows 10](https://img.shields.io/badge/Windows%2010-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-![Fedora](https://img.shields.io/badge/Fedora-51A2DA?style=for-the-badge&logo=fedora&logoColor=white)
+| Phase | Topics | Status |
+|---|---|---|
+| 1. Linux and networking foundations | System administration, systemd services, shell scripting, TCP/IP, DNS, firewalls | In progress |
+| 2. Tooling and automation | Git workflows, CI/CD, containers | Planned |
+| 3. Cloud and infrastructure as code | Cloud platforms, provisioning, configuration management | Planned |
 
----
+## Featured Projects
 
-## Projects / مشاريع مختارة
-- MJF — Deep-dive exploration of Java from fundamentals to advanced concepts.
-  https://github.com/Ledev0/MJF
-- LeVIX — A curated Neovim distribution (Lua config) with built-in LSP, debugging, and tooling for Java/Python/C/C++/Web.                      https://github.com/Ledev0/LeVIX
----
+### [LeVIX](https://github.com/Ledev0/LeVIX): Neovim IDE in Lua
+A development environment written from scratch, with an automation-first workflow.
 
-## Contact / تواصل
-- Email: seifamr.dev@gmail.com
-- GitHub: https://github.com/Ledev0
+- Installer with dependency checks, automatic backup of an existing config, and an upgrade mode that updates in place (`git pull` plus plugin sync)
+- Built-in health checks (`:checkhealth core.levix`) and a startup update check
+- Install guidance for Arch, Debian/Ubuntu, Fedora, Void, Gentoo and Nix, including NixOS notes
+- LSP, debugging (DAP), formatting and linting for Java, Python, C/C++, Lua and web development
+- Tech: Lua, Bash, Git
 
----
 
-Minimal, honest, and focused — I prefer clear goals and steady progress.
+**Also:** [MJF](https://github.com/Ledev0/MJF), a chapter-by-chapter Java learning journal.
+
+## Tech Stack
+
+| | |
+|---|---|
+| **Systems** | ![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=flat-square&logo=archlinux&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white) ![tmux](https://img.shields.io/badge/tmux-1BB91F?style=flat-square&logo=tmux&logoColor=white) |
+| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white) ![Lua](https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white) |
+| **Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Neovim](https://img.shields.io/badge/Neovim-57A143?style=flat-square&logo=neovim&logoColor=white) |
+
+## Contact
+
+- Email: [seifamr.dev@gmail.com](mailto:seifamr.dev@gmail.com)
+- GitHub: [@Ledev0](https://github.com/Ledev0)
