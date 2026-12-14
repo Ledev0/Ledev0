@@ -24,7 +24,7 @@ A chapter-by-chapter Java learning journal.
 
 ## Tech stack
 
-- **Languages:** Python, Java, C, Lua, Bash
+- **Languages:** Python, Java, C/C++, Lua, Bash
 - **Tools:** Git, GitHub, Neovim, tmux
 - **Systems:** Linux
 
