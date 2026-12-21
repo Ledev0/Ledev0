@@ -24,7 +24,7 @@ A chapter-by-chapter Java learning journal.
 
 ## Tech stack
 
-- **Languages:** Python, Java, C/C++, JS, HTML,CSS
+- **Languages:** Python, Java, C/C++, JS, HTML, CSS
 - **Tools:** Git, GitHub, Neovim, tmux
 - **Systems:** Linux
 
