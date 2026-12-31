@@ -18,9 +18,9 @@ I'm a developer who loves understanding how things work, from the operating syst
 
 A Neovim IDE written in Lua, with a guided installer, automatic backups, in-place upgrades, built-in health checks, and LSP, debugging, formatting and linting for Java, Python, C/C++, Lua and web development.
 
-### [MJF](https://github.com/Ledev0/MJF)
+### [AuthRes](https://github.com/Ledev0/AuthRes)
 
-A chapter-by-chapter Java learning journal.
+A Python research project for testing whether independent authorization policy implementations make consistent ALLOW/DENY decisions.
 
 ## Tech stack
 
